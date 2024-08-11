@@ -1,6 +1,7 @@
 # Leetcode Practice Questions
 ## Top K Frequent Elements
 **My Solution**<br>
+[Solution](https://github.com/brendanbwhan/Leetcode-Practice/blob/main/Top_k_frequent_elements.py)
 
 **LOs**<br>
 Check if key exists in dictionary<br>
