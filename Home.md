@@ -48,6 +48,14 @@ Floor division<br>
 **Solution**<br>
 [Solution](https://github.com/brendanbwhan/Leetcode-Practice/blob/main/Valid_palindrome.py)
 
-**LOs**
+**LOs**<br>
 Removing all non-alphanumeric characters<br>
 `s = re.sub(r'[^a-zA-Z0-9]', '', s)`
+
+## [Two Sum II](https://leetcode.com/problems/two-sum-ii-input-array-is-sorted/)
+**Solution**<br>
+[Solution](https://github.com/brendanbwhan/Leetcode-Practice/blob/main/Two_sum_II.py)
+
+**LOs**<br>
+- Carefully dissect the question to find out that the fact that the string is sorted plays a significant role.
+
