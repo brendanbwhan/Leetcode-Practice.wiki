@@ -59,3 +59,9 @@ Removing all non-alphanumeric characters<br>
 **LOs**<br>
 - Carefully dissect the question to find out that the fact that the string is sorted plays a significant role.
 
+## [3Sum](https://leetcode.com/problems/3sum/)
+**Solution**<br>
+[Solution](https://github.com/brendanbwhan/Leetcode-Practice/blob/main/3Sum.py)
+
+**LOs**<br>
+- Tough question
