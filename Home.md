@@ -37,3 +37,9 @@ Creating a default array of the same length<br>
 
 Floor division<br>
 `5 // 2 # returns 2`
+
+## [Longest Consecutive Sequence](https://leetcode.com/problems/longest-consecutive-sequence/description/)
+**Solution**<br>
+[Solution](https://github.com/brendanbwhan/Leetcode-Practice/blob/main/Longest_consecutive_sequence.py)
+
+**LOs**
