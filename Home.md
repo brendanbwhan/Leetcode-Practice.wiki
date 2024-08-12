@@ -1,5 +1,5 @@
 # Leetcode Practice Questions
-## Top K Frequent Elements
+## [Top K Frequent Elements](https://leetcode.com/problems/top-k-frequent-elements/description/)
 **My Solution**<br>
 [Solution](https://github.com/brendanbwhan/Leetcode-Practice/blob/main/Top_k_frequent_elements.py)
 
@@ -26,3 +26,14 @@ Reverse traversing an array<br>
 
 Creating a default array of the same length<br>
 `res = [0] * len(nums)`
+
+## [Valid Sudoku](https://leetcode.com/problems/valid-sudoku/)
+**Solution**<br>
+[Solution](https://github.com/brendanbwhan/Leetcode-Practice/blob/main/Valid_sudoku.py)
+
+**LOs**
+- The key to this question was to store the element's row, column, and 3x3 box info
+- Then you can use that to see if there are duplicate elements
+
+Floor division<br>
+`5 // 2 # returns 2`
