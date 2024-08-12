@@ -43,3 +43,11 @@ Floor division<br>
 [Solution](https://github.com/brendanbwhan/Leetcode-Practice/blob/main/Longest_consecutive_sequence.py)
 
 **LOs**
+
+## [Valid Palindrome](https://leetcode.com/problems/valid-palindrome/)
+**Solution**<br>
+[Solution](https://github.com/brendanbwhan/Leetcode-Practice/blob/main/Valid_palindrome.py)
+
+**LOs**
+Removing all non-alphanumeric characters<br>
+`s = re.sub(r'[^a-zA-Z0-9]', '', s)`
