@@ -65,3 +65,11 @@ Removing all non-alphanumeric characters<br>
 
 **LOs**<br>
 - Tough question
+
+## [Container With Most Water](https://leetcode.com/problems/container-with-most-water/description/)
+**Solution**<br>
+[Solution](https://github.com/brendanbwhan/Leetcode-Practice/blob/main/Container_with_most_water.py)
+
+**LOs**<br>
+- Apparently using if statements achieves a faster runtime than using min/max functions
+
