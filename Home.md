@@ -93,8 +93,15 @@ Declaring two variables at once<br>
 **Solution**<br>
 [Solution](https://github.com/brendanbwhan/Leetcode-Practice/blob/main/Longest_substring_without_repeating_characters.py)
 
-**LOs**
+**LOs**<br>
 Enumeration<br>
 `for right, char in enumerate(s):`
 - The right increments by one every iteration
 
+## [Longest Repeating Character Replacement](https://leetcode.com/problems/longest-repeating-character-replacement/)
+**Solution**<br>
+[Solution](https://github.com/brendanbwhan/Leetcode-Practice/blob/main/Longest-repeating-character-replacement.py)
+
+**LOs**<br>
+Dictionary default value if key doesn't exist<br>
+`count[s[right]] = count.get(s[right], 0) + 1`
