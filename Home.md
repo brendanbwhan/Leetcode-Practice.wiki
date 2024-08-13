@@ -73,3 +73,10 @@ Removing all non-alphanumeric characters<br>
 **LOs**<br>
 - Apparently using if statements achieves a faster runtime than using min/max functions
 
+## [Trapping Rain Water](https://leetcode.com/problems/trapping-rain-water/)
+**Solution**<br>
+[Solution](https://github.com/brendanbwhan/Leetcode-Practice/blob/main/Trapping_rain_water.py)
+
+**LOs**<br>
+Declaring two variables at once<br>
+`left, right = 0, len(height) - 1`
