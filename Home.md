@@ -88,3 +88,13 @@ Declaring two variables at once<br>
 **LOs**<br>
 - Key here is to understand that you cannot buy before you sell
 - Therefore, you don't want to constantly update the buy price of the stock and keep that value a minimum
+
+## [Longest Substring Without Repeating Characters](https://leetcode.com/problems/longest-substring-without-repeating-characters/)
+**Solution**<br>
+[Solution](https://github.com/brendanbwhan/Leetcode-Practice/blob/main/Longest_substring_without_repeating_characters.py)
+
+**LOs**
+Enumeration<br>
+`for right, char in enumerate(s):`
+- The right increments by one every iteration
+
