@@ -80,3 +80,11 @@ Removing all non-alphanumeric characters<br>
 **LOs**<br>
 Declaring two variables at once<br>
 `left, right = 0, len(height) - 1`
+
+## [Best Time to Buy and Sell Stock](https://leetcode.com/problems/best-time-to-buy-and-sell-stock/)
+**Solution**<br>
+[Solution](https://github.com/brendanbwhan/Leetcode-Practice/blob/main/Best_time_to_buy_and_sell_stock.py)
+
+**LOs**<br>
+- Key here is to understand that you cannot buy before you sell
+- Therefore, you don't want to constantly update the buy price of the stock and keep that value a minimum
