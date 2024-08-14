@@ -105,3 +105,19 @@ Enumeration<br>
 **LOs**<br>
 Dictionary default value if key doesn't exist<br>
 `count[s[right]] = count.get(s[right], 0) + 1`
+
+## [Permutation in String](https://leetcode.com/problems/permutation-in-string/)
+**Solution**<br>
+[Solution](https://github.com/brendanbwhan/Leetcode-Practice/blob/main/Permutation_in_string.py)
+
+**LOs**<br>
+Substrings<br>
+`str[0:2] # Hello -> He`
+
+Sorting strings<br>
+`sorted(_str_)`
+
+Character to integer expression
+`ord(_character_)`
+
+
