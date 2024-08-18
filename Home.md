@@ -153,3 +153,7 @@ Check if stack is empty<br>
 **LOs**
 `myTuple = ("John", "Peter", "Vicky")`<br>
 `x = "#".join(myTuple) # returns John#Peter#Vicky`
+
+## [Daily Temperatures](https://leetcode.com/problems/daily-temperatures/)
+**Solution**<br>
+[Solution](https://github.com/brendanbwhan/Leetcode-Practice/blob/main/Daily_temperatures.py)
