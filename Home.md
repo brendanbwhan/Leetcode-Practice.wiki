@@ -138,3 +138,10 @@ Stack peek() in python<br>
 
 Check if stack is empty<br>
 `if not stack:`
+
+## [Min Stack](https://leetcode.com/problems/min-stack/)
+**Solution**<br>
+[Solution](https://github.com/brendanbwhan/Leetcode-Practice/blob/main/Min_stack.py)
+
+**LOs**<br>
+- In a coding question like this, where you have to implement a class, always use `self.[whatever data structure]`<br>
