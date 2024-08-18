@@ -145,3 +145,7 @@ Check if stack is empty<br>
 
 **LOs**<br>
 - In a coding question like this, where you have to implement a class, always use `self.[whatever data structure]`<br>
+
+## [Evaluate Reverse Polish Notation](https://leetcode.com/problems/evaluate-reverse-polish-notation/description/)
+**Solution**<br>
+[Solution](https://github.com/brendanbwhan/Leetcode-Practice/blob/main/Evaluate_reverse_polish_notation.py)
