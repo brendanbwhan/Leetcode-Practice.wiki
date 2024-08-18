@@ -125,3 +125,16 @@ Character to integer expression
 [Solution](https://github.com/brendanbwhan/Leetcode-Practice/blob/main/Minimum-window-substring.py)
 
 **LOs**<br>
+
+## [Valid Parantheses](https://leetcode.com/problems/valid-parentheses/)
+**Solution**<br>
+[Solution](https://github.com/brendanbwhan/Leetcode-Practice/blob/main/Valid_parantheses.py)
+
+**LOs**<br>
+- Use an array with append() and pop() to create a stack
+
+Stack peek() in python<br>
+`stack[-1]`
+
+Check if stack is empty<br>
+`if not stack:`
