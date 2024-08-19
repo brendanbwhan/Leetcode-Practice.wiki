@@ -162,3 +162,10 @@ Join() function<br>
 ## [Search a 2D Matrix](https://leetcode.com/problems/search-a-2d-matrix/description/)
 **Solution**<br>
 [Solution](https://github.com/brendanbwhan/Leetcode-Practice/blob/main/Search_a_2d_matrix.py)
+
+## [Find Minimum in Rotated Sorted Array](https://leetcode.com/problems/find-minimum-in-rotated-sorted-array/)
+**Solution**<br>
+[Solution](https://github.com/brendanbwhan/Leetcode-Practice/blob/main/Find_minimum_in_rotated_sorted_array)
+
+**LOs**<br>
+- In a question as such, where the array is rotated, return the element on the index pointed by "left" pointer.
