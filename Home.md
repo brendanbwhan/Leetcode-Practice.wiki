@@ -157,3 +157,7 @@ Check if stack is empty<br>
 ## [Daily Temperatures](https://leetcode.com/problems/daily-temperatures/)
 **Solution**<br>
 [Solution](https://github.com/brendanbwhan/Leetcode-Practice/blob/main/Daily_temperatures.py)
+
+## [Search a 2D Matrix](https://leetcode.com/problems/search-a-2d-matrix/description/)
+**Solution**<br>
+[Solution](https://github.com/brendanbwhan/Leetcode-Practice/blob/main/Search_a_2d_matrix.py)
