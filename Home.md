@@ -151,6 +151,7 @@ Check if stack is empty<br>
 [Solution](https://github.com/brendanbwhan/Leetcode-Practice/blob/main/Evaluate_reverse_polish_notation.py)
 
 **LOs**<br>
+Join() function<br>
 `myTuple = ("John", "Peter", "Vicky")`<br>
 `x = "#".join(myTuple) # returns John#Peter#Vicky`
 
