@@ -169,3 +169,13 @@ Join() function<br>
 
 **LOs**<br>
 - In a question as such, where the array is rotated, return the element on the index pointed by "left" pointer.
+
+## [Invert Binary Tree](https://leetcode.com/problems/invert-binary-tree/)
+**Solution**<br>
+[Solution](https://github.com/brendanbwhan/Leetcode-Practice/blob/main/Invert_binary_tree.py)
+
+**LOs**<br>
+- Recursively traverse down to the child nodes
+
+Check if null Binary Tree<br>
+`if not root`
