@@ -179,3 +179,10 @@ Join() function<br>
 
 Check if null Binary Tree<br>
 `if not root`
+
+## [Maximum Depth of Binary Tree](https://leetcode.com/problems/maximum-depth-of-binary-tree/submissions/1363566872/)
+**Solution**<br>
+[Solution](https://github.com/brendanbwhan/Leetcode-Practice/blob/main/Maximum_depth_of_binary_tree.py)
+
+**LOs**<br>
+- When recursively calling the method always include `self.[method]`
