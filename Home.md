@@ -186,3 +186,9 @@ Check if null Binary Tree<br>
 
 **LOs**<br>
 - When recursively calling the method always include `self.[method]`
+
+## [Diameter of a Binary Tree](https://leetcode.com/problems/diameter-of-binary-tree/)
+**Solution**<br>
+[Solution](https://github.com/brendanbwhan/Leetcode-Practice/blob/main/Diameter_of_a_binary_tree.py)
+
+**LOs**<br>
